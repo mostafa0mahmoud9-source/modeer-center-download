@@ -1,0 +1,8 @@
+version: 2.8.0
+files:
+  - url: Modeer-Center-Setup-2.8.0.exe
+    sha512: wc2KG9ZCaRXee4zDETHAWuz1ebRGJdQZEHsMojp6vZ04tHZF1lwg2RF5Cb2ZNvAjLpCQYnGqRRXTJIqo3bqUww==
+    size: 96277354
+path: Modeer-Center-Setup-2.8.0.exe
+sha512: wc2KG9ZCaRXee4zDETHAWuz1ebRGJdQZEHsMojp6vZ04tHZF1lwg2RF5Cb2ZNvAjLpCQYnGqRRXTJIqo3bqUww==
+releaseDate: '2026-12-09T04:51:55.386Z'
